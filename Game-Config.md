@@ -17,7 +17,7 @@ randomuseragent = yes
 timeout = 10
 ```
 
-### **modspath** is where you will enter the path to the folder where the mods are hosted. They can be found on the [Wiki Page](https://github.com/Official-Husko/Husko-s-SteamWorkshop-Downloader/wiki/Game-Specific-Paths) if you are unsure.  
+**modspath** is where you will enter the path to the folder where the mods are hosted. They can be found on the [Wiki Page](https://github.com/Official-Husko/Husko-s-SteamWorkshop-Downloader/wiki/Game-Specific-Paths) if you are unsure.  
   
 **proxies** is where you can choose if you want to use proxies to hide your real ip to avoid potential bans for making many requests. They are freshly scraped each startup of the bot from 1 of 5 addresses and each time the bot makes a request a random proxy will be selected.  
   
